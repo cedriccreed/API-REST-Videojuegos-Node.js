@@ -43,6 +43,8 @@ Obtiene la lista completa de todos los videojuegos almacenados.
 
 > ✅ **Creado inicialmente** - Primer endpoint implementado
 
+![GET Todos los Videojuegos](./images/Captura%20de%20pantalla%202025-11-15%20041820.png)
+
 **Configuración en Postman:**
 - **Método:** `GET`
 - **URL:** `http://localhost:3127/`
@@ -138,6 +140,8 @@ Obtiene un videojuego específico buscándolo por su ID.
 
 > 🆕 **Agregado después** - Para completar las operaciones CRUD
 
+![GET Videojuego por ID](./images/Captura%20de%20pantalla%202025-11-15%20041833.png)
+
 **Configuración en Postman:**
 - **Método:** `GET`
 - **URL:** `http://localhost:3127/videojuego/3`
@@ -184,6 +188,8 @@ Obtiene un videojuego específico buscándolo por su ID.
 Crea y guarda un nuevo videojuego en la lista. El ID se genera automáticamente.
 
 > ✅ **Creado inicialmente** - Permite agregar nuevos juegos desde Postman
+
+![POST Guardar Videojuego](./images/Captura%20de%20pantalla%202025-11-15%20041850.png)
 
 **Configuración en Postman:**
 - **Método:** `POST`
@@ -238,6 +244,8 @@ Crea y guarda un nuevo videojuego en la lista. El ID se genera automáticamente.
 Actualiza el título y/o precio de un videojuego existente identificado por su ID.
 
 > 🆕 **Agregado después** - Para completar las operaciones CRUD
+
+![PUT Actualizar Videojuego](./images/Captura%20de%20pantalla%202025-11-15%20041905.png)
 
 **Configuración en Postman:**
 - **Método:** `PUT`
@@ -322,6 +330,8 @@ Elimina un videojuego de la lista identificándolo por su ID.
 
 > ✅ **Creado inicialmente** - Permite eliminar juegos desde Postman
 
+![DELETE Eliminar Videojuego](./images/Captura%20de%20pantalla%202025-11-15%20041921.png)
+
 **Configuración en Postman:**
 - **Método:** `DELETE`
 - **URL:** `http://localhost:3127/eliminar-juego/3`
@@ -381,6 +391,20 @@ Esta API implementa todas las operaciones CRUD:
 - 🆕 **Agregado** = Agregado después para completar el CRUD
 
 ---
+
+## 📸 Capturas de Pantalla
+
+### Servidor en Ejecución
+
+![Servidor Node.js](./images/Captura%20de%20pantalla%202025-11-15%20042158.png)
+
+### Ejemplos de Respuestas en Postman
+
+Las siguientes imágenes muestran ejemplos de las respuestas de cada endpoint:
+
+![Respuesta GET Todos](./images/Captura%20de%20pantalla%202025-11-15%20042220.png)
+
+![Respuesta POST](./images/Captura%20de%20pantalla%202025-11-15%20042303.png)
 
 ## 📝 Flujo Completo de Prueba en Postman
 
